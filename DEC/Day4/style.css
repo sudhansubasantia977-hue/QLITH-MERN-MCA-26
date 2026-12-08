@@ -1,0 +1,70 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  border: 1px solid red;
+}
+
+.hex-col {
+  color: red;
+  background-color: #034a50;
+  border: 5px solid #00f;
+}
+
+.rgb-col {
+  color: #00f;
+  background-color: #9ac073;
+  border: 5px solid #620112;
+}
+
+.rgba-col {
+  background-color: rgba(489, 34, 30, 0.5);
+}
+
+#container {
+  border: 1px solid red;
+  height: 400px;
+  background-color: aquamarine;
+  background-image: url("./bg\ image.png");
+  background-repeat: no-repeat;
+  /* background-size: contain; */
+  background-size: cover;
+  background-position: top;
+  background-position: bottom;
+  background-position: left;
+  background-position: right;
+  background-position: center;
+  overflow: auto;
+  background-attachment: local;
+  background-attachment: scroll;
+}
+
+#grediant-col {
+  height: 400px;
+  /* background: linear-gradient(to right, red, green, yellow, blue); */
+  background: linear-gradient(45deg, red, green, yellow, blue);
+}
+
+#gredient-cercle {
+  height: 400px;
+  background: radial-gradient(red, blue, green, black);
+}
+
+#gredient-conic {
+  height: 400px;
+  background: conic-gradient(green, blue, black, red);
+}
+
+.font-text-line p {
+  background-color: aqua;
+  font-size: xx-large;
+  font-style: italic;
+}
+
+.font-text-line > p:nth-child(2) {
+  text-align: center;
+  line-height: 180px;
+  letter-spacing: 20px;
+}

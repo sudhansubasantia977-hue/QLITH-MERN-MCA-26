@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+#container {
+  border: 10px solid black;
+  height: 1000px;
+  background: red;
+  background-repeat: no-repeat;
+  background-image: url(./spider\ man.png);
+  background-position-x: center;
+}
+
+#container h1 {
+  color: black;
+  text-align: center;
+  font-size: 180px;
+}
+
+#container p {
+  text-align: center;
+  color: whitesmoke;
+}
+
+.circle {
+  width: 94vmin;
+  height: 94vmin;
+
+  background: radial-gradient(
+    circle,
+    #ff3838 0%,
+    #ff4b16 15%,
+    #ffae00 28%,
+    #f6e500 40%,
+    #8bdc38 52%,
+    #00c5ce 64%,
+    #1764e8 76%,
+    #6500b9 88%,
+    #a000e8 100%
+  );
+
+  box-shadow:
+    inset 0 12px 25px rgba(255, 255, 255, 0.35),
+    inset 0 -20px 30px rgba(40, 0, 70, 0.65),
+    0 15px 25px rgba(60, 0, 100, 0.25);
+}
