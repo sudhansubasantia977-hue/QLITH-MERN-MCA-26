@@ -1,0 +1,26 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+p::after {
+  content: "Bye Guys...";
+}
+p::before {
+  content: "Hello Guys...";
+}
+p::first-letter {
+  font-size: large;
+  color: aqua;
+}
+p::first-line {
+  color: rgb(252, 5, 5);
+  font-size: medium;
+}
+.basic::selection {
+  background-color: aqua;
+  border: 1px solid red;
+}
+input::placeholder {
+  background-color: aqua;
+  border: 1px solid red;
+}

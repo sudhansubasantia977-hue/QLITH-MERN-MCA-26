@@ -1,0 +1,40 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+.btn {
+  border: 1px solid aqua;
+  background-color: aquamarine;
+}
+.btn:hover {
+  border: 1px solid red;
+  background-color: aqua;
+}
+.btn:active {
+  background-color: yellow;
+}
+
+.btn:focus {
+  border: 1px solid aqua;
+  background-color: wheat;
+}
+ol li:first-child {
+  border: 1px solid red;
+  background-color: aqua;
+}
+ol li:last-child {
+  border: 1px solid red;
+  background-color: rgb(21, 255, 0);
+}
+ol li:nth-child(even) {
+  border: 1px solid red;
+  background-color: rgb(255, 213, 0);
+}
+
+input[type="checkbox"]:checked {
+  accent-color: rgb(255, 155, 127);
+}
+
+.btn:disabled {
+  background-color: black;
+}
