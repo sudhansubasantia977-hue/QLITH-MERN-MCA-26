@@ -1,8 +1,57 @@
-div {
-  border: 1px solid aqua;
-  background-color: blue;
-  height: 100px;
+* {
+  margin: 0;
+  padding: 0;
 }
 
-span {
+/* div{
+    border: 1px solid red;
+    background-color: aqua;
+    height: 100px;
+} */
+/* span{
+    border: 1px solid red;
+    background-color: aqua;
+} */
+/* .containe-class{
+    border: 1px solid orange;
+    background-color: blueviolet;
+    color: aliceblue;
+ }
+ .id-containe{
+    background-color: yellow;
+    border: 1px solid black;
+ } */
+/* 
+ h1,h3,css-class {
+    border: 1px solid red;
+    background-color: yellow;
+ } */
+/* .container{
+    border: 1px solid red;
+  }
+  .container p{
+    /* background-color: yellow; */
+/* }
+  .container > P{
+    background-color: pink;
+  }
+  .container > p ~ h1{
+    background-color: green;
+  } */
+/* .container{
+    border: 1px solid red;
+} */
+#id-selector {
+  border: 1px solid red;
+}
+/* #id-selector p::before{
+    content: "This content from css ";
+    background-color: aquamarine;
+}
+#id-selecto p::after{
+    content: "this content from css";
+    background-color: aquamarine;
+} */
+#id-selector p::first-letter {
+  font-size: 100px;
 }

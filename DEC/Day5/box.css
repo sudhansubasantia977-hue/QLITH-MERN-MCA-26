@@ -1,0 +1,58 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+.container {
+  /* /thickness style color/ */
+  /* /border:1px solid red/ */
+  border-width: 5px;
+  border-style: dashed;
+  border-style: solid;
+  border-style: dotted;
+  border-style: double;
+  border-style: groove;
+  border-style: inset;
+  border-style: outset;
+  /* /border-style:none/ */
+  border-color: red;
+
+  /*padding:spx:*/
+  /* padding left: 15px;
+padding right:15px;
+padding top: 15px;
+padding button:15px */
+  /* padding: 20px;
+  margin: 10px 20px;
+  margin: 10px 20px 5px;
+  margin: 30px 20px 10px 5px; */
+  margin: 20px;
+}
+.shadow-container {
+  border: 1px solid blue;
+  height: 100px;
+  width: 150px;
+  /* box-shadow: 5px 5px 10px blue;
+  box-shadow: inset 5px 5px 15px red; */
+  box-shadow:
+    rgba(240, 46, 170, 0.4) -5px 5px,
+    rgba(240, 46, 170, 0.3) -10px 10px,
+    rgba(240, 46, 170, 0.2) -15px 15px,
+    rgba(240, 46, 170, 0.1) -20px 20px,
+    rgba(240, 46, 170, 0.05) -25px 25px;
+}
+
+.unit-container {
+  border: 1px solid red;
+  /* width: 50%; */
+  width: 50vw;
+  height: 20vh;
+}
+.em-clss {
+  font-size: 20px;
+}
+.em-clss {
+  font: size 5em;
+}
+.rem-clss {
+  font-size: 2rem;
+}
