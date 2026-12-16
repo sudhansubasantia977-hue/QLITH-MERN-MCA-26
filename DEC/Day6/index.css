@@ -1,0 +1,106 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.flex-container {
+  border: 1px solid red;
+  background-color: blue;
+  display: flex;
+
+  /* flex-direction: row; */
+  /* flex-direction: column;
+  flex-direction: column-reverse;
+  flex-direction: row-reverse; */
+
+  /* justify-content: flex-start;
+  justify-content: flex-end;
+  justify-content: space-around;
+  justify-content: space-between;
+  justify-content: space-evenly;
+  justify-content: center; */
+
+  /* height: 500px;
+  align-items: center;
+  align-items: first baseline;
+  align-items: flex-end; */
+  flex-wrap: nowrap;
+  flex-wrap: wrap;
+  flex-wrap: wrap-reverse;
+  row-gap: 20px;
+  column-gap: 5px;
+  gap: 20px 5px;
+  gap: 5px;
+}
+.flex-container-child {
+  border: 1px solid green;
+  height: 100px;
+  width: 100px;
+  background-color: greenyellow;
+}
+.grow-container {
+  border: 1px solid red;
+  background-color: rgb(152, 230, 152);
+  display: flex;
+}
+.grow-child-container {
+  height: 100px;
+  width: 100px;
+  border: 1px solid green;
+}
+
+.grow-child-container:first-child {
+  background-color: yellow;
+  flex-grow: 1;
+}
+.grow-child-container:nth-child(2) {
+  background-color: red;
+  flex-grow: 4;
+}
+.grow-child-container:last-child {
+  background-color: aqua;
+  flex-grow: 1;
+}
+.shrink-container {
+  border: 1px solid green;
+  background-color: aquamarine;
+  display: flex;
+}
+.shrink-child-container {
+  height: 100px;
+  width: 100px;
+  border: 1px solid red;
+}
+.shrink-child-container:first-child {
+  background-color: rgb(103, 253, 10);
+  flex-shrink: 1;
+}
+.shrink-child-container:nth-child(2) {
+  background-color: rgb(34, 167, 112);
+  flex-shrink: 2;
+}
+.shrink-child-container:last-child {
+  background-color: rgb(243, 118, 9);
+  flex-shrink: 4;
+}
+.order-container {
+  border: 1px solid green;
+  background-color: rgb(201, 59, 170);
+  display: flex;
+}
+.order-child-container {
+  height: 100px;
+  width: 100px;
+}
+.order-child-container:first-child {
+  background-color: rgb(67, 10, 253);
+  order: 1;
+}
+.order-child-container:nth-child(2) {
+  background-color: rgb(57, 129, 218);
+  order: 5;
+}
+.order-child-container:last-child {
+  background-color: rgb(126, 243, 9);
+  order: 3;
+}

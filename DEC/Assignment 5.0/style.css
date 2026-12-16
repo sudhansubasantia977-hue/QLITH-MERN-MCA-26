@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #d9ffff;
+}
+.profile-card {
+  background: white;
+  width: 470px;
+  padding: 30px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px #999;
+}
+.profile-card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+.profile-card h2 {
+  color: #333;
+  margin-bottom: 18px;
+}
+.profile-card p {
+  color: #777;
+  font-size: 18px;
+  margin-bottom: 18px;
+}
+.buttons button {
+  background: #087cf0;
+  color: white;
+  border: 1px solid #087cf0;
+  padding: 12px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 5px;
+}
+.buttons .message {
+  background: white;
+  color: #087cf0;
+}
